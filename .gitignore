@@ -4,5 +4,6 @@ work/
 outputs/ShotKey.app/
 outputs/*.dmg
 !outputs/ShotKey-1.2.dmg
+!outputs/ShotKey-1.7.dmg
 *.xcuserstate
 DerivedData/

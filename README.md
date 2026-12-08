@@ -1,5 +1,7 @@
 # ShotKey
 
+The 1.7 editor is documented in [Frozen screenshot editor](docs/EDITOR.md). The `checkpoint/v1.2.0` branch preserves the original release.
+
 <p align="center">
   <img src="docs/images/shotkey-icon.png" width="128" alt="ShotKey app icon">
 </p>
@@ -12,6 +14,8 @@ I also wanted a second shortcut where I could drag a rectangle around exactly wh
 
 So I created ShotKey. It is a small native menu-bar app focused on making those two actions fast and dependable.
 
+Then I kept reaching for a few more things: an arrow, a quick crop, a color from one exact pixel, or text I could copy out of a screenshot. I wanted those right there, without opening another app. The editor now does that too. I can also bring in an image from my clipboard, edit it, and copy it back without leaving another file on my Desktop.
+
 ![ShotKey settings showing its shortcuts and output options](docs/images/shotkey-settings.png)
 
 ## What ShotKey does
@@ -20,6 +24,10 @@ So I created ShotKey. It is a small native menu-bar app focused on making those 
 - Lets you drag to capture any rectangular area.
 - Works with an external or ultrawide display as well as the Mac's built-in screen.
 - Lets you choose your own global shortcuts.
+- Freezes the screen and opens an annotation editor: arrows, lines, rectangles, ellipses, pen, highlighter, numbered steps, text, blur and crop.
+- Remembers one color, stroke size and fill setting across tools, with six one-key color presets.
+- Hands focus back to the app you were using when you finish.
+- Provides global exact-pixel color picking and on-screen OCR without opening the full editor.
 - Offers three clear results after every capture:
   - save the image and copy it to the clipboard;
   - copy it to the clipboard only;
@@ -31,9 +39,9 @@ So I created ShotKey. It is a small native menu-bar app focused on making those 
 
 ## Install
 
-ShotKey 1.2 currently provides an Apple silicon build for macOS 14 or newer.
+ShotKey 1.7 currently provides an Apple silicon build for macOS 14 or newer.
 
-1. Download [ShotKey 1.2](outputs/ShotKey-1.2.dmg).
+1. Download [ShotKey 1.7](outputs/ShotKey-1.7.dmg).
 2. Open the DMG and drag ShotKey into **Applications**.
 3. Open ShotKey and allow **Screen & System Audio Recording** when macOS asks.
 4. Use **Quit & Reopen** if macOS shows that button.
